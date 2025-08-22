@@ -1,0 +1,127 @@
+.navbar {
+  background-color: #2c3e50;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+  }
+
+  .logo {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: color 0.2s;
+
+    &:hover {
+      color: #3498db;
+    }
+  }
+
+  .navLinks {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .navLink {
+    color: #bdc3c7;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    transition: all 0.2s;
+    font-weight: 500;
+
+    &:hover {
+      color: #ecf0f1;
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    &.active {
+      color: #3498db;
+      background-color: rgba(52, 152, 219, 0.1);
+    }
+  }
+
+  .userSection {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-left: 1rem;
+    border-left: 1px solid #34495e;
+  }
+
+  .userName {
+    color: #ecf0f1;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+
+  .logoutBtn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s;
+
+    &:hover {
+      background-color: #c0392b;
+      transform: translateY(-1px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+}
+
+// Responsive design
+@media (max-width: 768px) {
+  .navbar {
+    .container {
+      padding: 0 0.5rem;
+      height: 50px;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+    }
+
+    .navLinks {
+      gap: 0.75rem;
+    }
+
+    .navLink {
+      padding: 0.4rem 0.6rem;
+      font-size: 0.9rem;
+    }
+
+    .userName {
+      font-size: 0.8rem;
+      display: none; // Hide welcome message on mobile
+    }
+
+    .logoutBtn {
+      padding: 0.4rem 0.8rem;
+      font-size: 0.8rem;
+    }
+
+    .userSection {
+      gap: 0.5rem;
+      padding-left: 0.5rem;
+    }
+  }
+}
